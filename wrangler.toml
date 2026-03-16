@@ -1,0 +1,22 @@
+name = "raices-medicas-api"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+# ---------- R2 Bucket ----------
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "raices-medicas-media"
+# preview_bucket_name = "raices-medicas-media-preview"  # optional: for local dev
+
+# ---------- D1 Database ----------
+[[d1_databases]]
+binding = "DB"
+database_name = "raices-medicas-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+# After creating your D1 database via the Cloudflare dashboard or CLI:
+#   wrangler d1 create raices-medicas-db
+# Copy the database_id from the output and paste it above.
+
+# ---------- Environment Variables ----------
+# [vars]
+# PUBLIC_R2_URL = "https://media.raicesmedicas.health"
