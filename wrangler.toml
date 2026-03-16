@@ -12,7 +12,7 @@ bucket_name = "raices-medicas-media"
 [[d1_databases]]
 binding = "DB"
 database_name = "raices-medicas-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "880dbd6b-ab6e-4416-80cd-610944607359"
 # After creating your D1 database via the Cloudflare dashboard or CLI:
 #   wrangler d1 create raices-medicas-db
 # Copy the database_id from the output and paste it above.
